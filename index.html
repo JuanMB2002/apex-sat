@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué es Apex SAT?</title>
+<meta name="description" content="Apex SAT: la plataforma de práctica para el Digital SAT del Curso SAT Completo en Highlands International School. Video de 3:45.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Qué es Apex SAT?">
+<meta property="og:description" content="La plataforma de práctica para el Digital SAT del Curso SAT Completo en Highlands International School. Mira el video (3:45).">
+<meta property="og:url" content="https://juanmb2002.github.io/apex-sat/">
+<meta property="og:image" content="https://juanmb2002.github.io/apex-sat/poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, confident product briefing for parents and students; short sentences, real facts only.
+   IDEA: a screening card from the course itself — the Apex SAT video stage carried onto the page.
+   PICTURE: the video player, large, framed like the app window it shows, on the deep navy stage.
+   COLOUR and TYPE: Apex navy #0C2545 ground, accent blue #2D5BD7 / #6F9BFF, white; Public Sans 800/600/400.
+   LAYOUT: brand bar, title + lead, full-width video, four plain facts, the course card with the WhatsApp action. */
+:root{color-scheme:dark;--bg:#0C2545;--deep:#071A33;--ink:#F3F6FC;--dim:#AEBDD6;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.05);--accent:#2D5BD7;--accent2:#6F9BFF;--wa:#1F9D57}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#12305A 0%,var(--bg) 45%,var(--deep) 100%) fixed;color:var(--ink);font:16px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+a{color:var(--accent2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:22px;letter-spacing:-.02em}
+.brand b{color:var(--accent2);font-weight:700}
+.bar small{color:var(--dim);font-size:14px;text-align:right}
+.hero{padding:28px 0 8px}
+.kick{color:var(--accent2);font-weight:600;font-size:15px;margin:0 0 10px}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;letter-spacing:-.03em;margin:0;font-weight:800;text-wrap:balance}
+.lead{color:var(--dim);font-size:clamp(16px,1.9vw,19px);max-width:62ch;margin:16px 0 0}
+.screen{margin:30px 0 10px;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 40px 120px rgba(4,14,30,.6),0 0 0 1px rgba(45,91,215,.15)}
+.screen .chrome{display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;background:#EEF2F8}
+.screen .chrome i{width:10px;height:10px;border-radius:50%;background:#CDD5E3;display:block}
+.screen .chrome span{margin-left:10px;display:inline-flex;align-items:center;gap:7px;background:#fff;border-radius:8px 8px 0 0;padding:6px 12px;font-size:12px;font-weight:600;color:#18233A;align-self:flex-end}
+video{display:block;width:100%;aspect-ratio:16/9;background:#071A33}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--dim);font-size:14px;margin:12px 2px 0}
+.band{padding:clamp(28px,4vw,56px) 0}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 18px;font-weight:800}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.fact h3{margin:0 0 6px;font-size:18px;letter-spacing:-.01em}
+.fact p{margin:0;color:var(--dim);font-size:15.5px}
+.course{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.card{background:#F5F7FB;color:#18233A;border-radius:18px;padding:24px 26px}
+.card h2{color:#0C2545}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:8.6em minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid #E5E9F1}
+.rows li:first-child{border-top:0}
+.rows b{color:#56627A;font-weight:600;font-size:14px;padding-top:2px}
+.rows span{font-weight:600}
+.rows em{display:block;font-style:normal;font-weight:400;color:#56627A;font-size:14.5px}
+.cta{display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.cta p{margin:0;color:var(--dim)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 20px;border-radius:12px;background:var(--wa);color:#fff;font-weight:700;font-size:17px;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+.num{font-size:28px;font-weight:800;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.note{color:var(--dim);font-size:14px;margin-top:12px}
+.en{border-top:1px solid var(--line);margin-top:8px;padding-top:22px;color:var(--dim);font-size:15px}
+.en b{color:var(--ink)}
+footer{color:var(--dim);font-size:13px;padding:26px 0 40px}
+@media(max-width:760px){.facts,.course{grid-template-columns:minmax(0,1fr)}.bar small{display:none}.rows li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:no-preference){.screen{animation:rise .7s cubic-bezier(.22,1,.36,1) both}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="#video" aria-label="Apex SAT">
+      <svg width="30" height="30" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M3.5 17.5 L14 6 L24.5 17.5" stroke="#2D5BD7" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 22.5 L14 16 L19.5 22.5" stroke="#2D5BD7" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/></svg>
+      <span>Apex <b>SAT</b></span>
+    </a>
+    <small>Curso SAT Completo · Highlands International School</small>
+  </header>
+
+  <section class="hero">
+    <p class="kick">Para alumnos y familias del Curso SAT Completo</p>
+    <h1>¿Qué es Apex SAT?</h1>
+    <p class="lead">Es la plataforma de práctica para el Digital SAT con la que se trabaja el curso: cada alumno tiene su cuenta, practica con unas 3,000 preguntas organizadas como el examen oficial, y la práctica se ajusta a lo que cada uno necesita. En este video te explicamos cómo funciona.</p>
+  </section>
+
+  <figure class="screen" id="video" style="margin-left:0;margin-right:0">
+    <div class="chrome"><i></i><i></i><i></i><span><svg width="13" height="13" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M3.5 17.5 L14 6 L24.5 17.5" stroke="#2D5BD7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 22.5 L14 16 L19.5 22.5" stroke="#2D5BD7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/></svg>Apex SAT</span></div>
+    <video controls playsinline preload="metadata" poster="poster.jpg" src="apex-sat-video.mp4" controlslist="nodownload" oncontextmenu="return false">
+      Tu navegador no puede reproducir este video.
+    </video>
+  </figure>
+  <div class="meta"><span>Video en español · 3:45</span><span>Recorrido completo por la plataforma</span></div>
+
+  <section class="band">
+    <h2>En pocas palabras</h2>
+    <div class="facts">
+      <article class="fact"><h3>Diagnóstico inicial</h3><p>Un diagnóstico de Matemática y otro de Reading &amp; Writing fijan el punto de partida de cada alumno en cada habilidad.</p></article>
+      <article class="fact"><h3>Práctica inteligente</h3><p>Un motor adaptativo detecta en qué habilidades necesita más trabajo y le propone preguntas con el reto justo, con solucionario paso a paso.</p></article>
+      <article class="fact"><h3>Tareas con seguimiento</h3><p>El profesor asigna tareas con hasta tres intentos por pregunta y ve quién las completó y en qué preguntas falló cada alumno.</p></article>
+      <article class="fact"><h3>Reporte semanal</h3><p>Cada lunes se genera un reporte de cada alumno, con una versión para las familias en español y sin tecnicismos.</p></article>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="course">
+      <div class="card">
+        <h2>El curso</h2>
+        <ul class="rows">
+          <li><b>Examen SAT</b><span>Sábado 6 de marzo de 2027</span></li>
+          <li><b>Duración</b><span>6 semanas<em>2 h de Matemáticas + 2 h de Inglés por semana · 24 horas en total</em></span></li>
+          <li><b>Inicio estimado</b><span>Semana del 25 de enero de 2027</span></li>
+          <li><b>Horario</b><span>Por anunciar (TBA)<em>Te confirmamos días y horas cuando nos escribas.</em></span></li>
+          <li><b>Inscripción al SAT</b><span>Hasta el 19 de febrero de 2027<em>Se hace aparte, en College Board.</em></span></li>
+        </ul>
+      </div>
+      <div class="cta">
+        <div>
+          <h2 style="margin-bottom:8px">Reserva tu cupo</h2>
+          <p>Escríbenos por WhatsApp y te damos todos los detalles.</p>
+          <p class="note">WhatsApp</p>
+          <div class="num">6937-6695</div>
+        </div>
+        <a class="btn" href="https://wa.me/50369376695?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20Curso%20SAT%20Completo%20(examen%20del%206%20de%20marzo)%20en%20Highlands." target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.5.3-1.6.5-3.2-.5a9.2 9.2 0 0 1-2.9-2.9c-1-1.6-.8-2.7-.4-3.1z" fill="#fff"/></svg>
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+    <p class="en"><b>In English:</b> Apex SAT is the adaptive Digital SAT practice platform used throughout the Complete SAT Course at Highlands International School. The video is in Spanish. SAT exam: Saturday, March 6, 2027 · 6 weeks, 2 h Math + 2 h English per week · estimated start: week of January 25, 2027 · schedule TBA. Book your spot on WhatsApp: 6937-6695.</p>
+  </section>
+
+  <footer>Apex SAT · Curso SAT Completo en Highlands International School</footer>
+</div>
+</body>
+</html>
