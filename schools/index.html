@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex SAT for schools</title>
+<meta name="description" content="Apex SAT is a web platform for running an SAT prep course at your school. Watch the 3-minute presentation.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apex SAT for schools">
+<meta property="og:description" content="A web platform for running an SAT prep course at your school. Watch the 3-minute presentation.">
+<meta property="og:url" content="https://juanmb2002.github.io/apex-sat/schools/">
+<meta property="og:image" content="https://juanmb2002.github.io/apex-sat/schools/poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a founder presenting to a school's leadership — plain, confident, every claim from the video.
+   PICTURE: the presentation video framed like the app window, then the offer, then the proof.
+   COLOUR/TYPE: Apex navy ground, accent blue, WhatsApp green for the one action; Public Sans 800/600/400. */
+:root{color-scheme:dark;--bg:#0C2545;--deep:#071A33;--ink:#F3F6FC;--dim:#AEBDD6;--faint:#7F92B3;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.05);--card2:rgba(255,255,255,.08);--accent:#2D5BD7;--accent2:#6F9BFF;--wa:#1F9D57}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:radial-gradient(120% 70% at 50% 0%,#12305A 0%,var(--bg) 42%,var(--deep) 100%) fixed;color:var(--ink);font:16px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+a{color:var(--accent2)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:22px;letter-spacing:-.02em}
+.brand b{color:var(--accent2);font-weight:700}
+.brand small{font-size:13px;font-weight:600;color:var(--dim);letter-spacing:0;border-left:1px solid var(--line);padding-left:10px;margin-left:2px}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+.lang button{font:inherit;font-size:13px;font-weight:700;color:var(--dim);background:none;border:0;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+.lang button[aria-pressed=true]{background:var(--ink);color:#0C2545}
+.lang button:focus-visible,.btn:focus-visible,.chap:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.hero{padding:34px 0 6px}
+.kick{color:var(--accent2);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
+h1{font-size:clamp(34px,5.6vw,60px);line-height:1.04;letter-spacing:-.035em;margin:0;font-weight:800;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent2);display:block;text-wrap:balance}
+.lead{color:var(--dim);font-size:clamp(17px,2vw,20px);max-width:60ch;margin:18px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 20px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{background:var(--card2);color:var(--ink);border:1px solid var(--line)}
+.screen{margin:36px 0 0;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 40px 120px rgba(4,14,30,.6),0 0 0 1px rgba(45,91,215,.15)}
+.screen .chrome{display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;background:#EEF2F8}
+.screen .chrome i{width:10px;height:10px;border-radius:50%;background:#CDD5E3;display:block}
+.screen .chrome span{margin-left:10px;display:inline-flex;align-items:center;gap:7px;background:#fff;border-radius:8px 8px 0 0;padding:6px 12px;font-size:12px;font-weight:600;color:#18233A;align-self:flex-end}
+video{display:block;width:100%;aspect-ratio:16/9;background:#071A33}
+.meta{color:var(--dim);font-size:14px;margin:12px 2px 0}
+.chapters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.chap{font:inherit;font-size:13.5px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer;min-height:36px}
+.chap b{color:var(--accent2);font-weight:700;margin-right:6px;font-variant-numeric:tabular-nums}
+.chap:hover{background:var(--card2)}
+.band{padding:clamp(40px,6vw,76px) 0 0}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.08;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.sub{color:var(--dim);margin:0 0 24px;max-width:62ch}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.offer article{position:relative;background:linear-gradient(180deg,rgba(45,91,215,.16),rgba(45,91,215,.04));border:1px solid rgba(111,155,255,.28);border-radius:18px;padding:26px 26px 24px}
+.offer .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0C2545;background:var(--accent2);border-radius:6px;padding:3px 8px;margin-bottom:12px}
+.offer h3{font-size:22px;letter-spacing:-.015em;margin:0 0 8px}
+.offer p{margin:0;color:var(--dim)}
+.note{color:var(--faint);font-size:14.5px;margin:16px 2px 0}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px}
+.card .n{display:block;font-size:12.5px;font-weight:800;color:var(--accent2);letter-spacing:.1em;margin-bottom:8px}
+.card h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--dim);font-size:15.5px}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.checks li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--ink);font-weight:500}
+.checks svg{flex:none;margin-top:2px}
+.cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none;counter-reset:s}
+.cycle li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px;counter-increment:s}
+.cycle li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:14px;margin-bottom:12px}
+.cycle h3{margin:0 0 4px;font-size:17px}
+.cycle p{margin:0;color:var(--dim);font-size:15px}
+.cta{margin:clamp(48px,7vw,88px) 0 0;border-radius:22px;padding:clamp(28px,4vw,44px);background:radial-gradient(120% 140% at 0% 0%,rgba(45,91,215,.35),rgba(45,91,215,.06) 60%),var(--card);border:1px solid rgba(111,155,255,.3);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+.cta h2{margin-bottom:8px}
+.cta p{margin:0;color:var(--dim)}
+.cta .who{margin-top:14px;color:var(--ink);font-weight:600}
+.cta .side{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.num{font-size:30px;font-weight:800;letter-spacing:-.02em;text-align:center;font-variant-numeric:tabular-nums}
+.label{color:var(--dim);font-size:13px;text-align:center;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+footer{color:var(--faint);font-size:13px;padding:34px 0 44px;display:flex;flex-direction:column;gap:6px}
+@media(max-width:860px){.cycle{grid-template-columns:repeat(2,minmax(0,1fr))}.cta{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.offer,.grid4,.grid2,.checks{grid-template-columns:minmax(0,1fr)}.brand small{display:none}.btn{flex:1 1 auto}}
+@media(max-width:340px){.cycle{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.screen{animation:rise .7s cubic-bezier(.22,1,.36,1) both}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="#top" aria-label="Apex SAT">
+      <svg width="30" height="30" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M3.5 17.5 L14 6 L24.5 17.5" stroke="#2D5BD7" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 22.5 L14 16 L19.5 22.5" stroke="#2D5BD7" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/></svg>
+      <span>Apex <b>SAT</b></span>
+      <small data-i18n="barTag">For schools</small>
+    </a>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <p class="kick" data-i18n="kick">Apex SAT for schools</p>
+    <h1 data-i18n="h1">The SAT is digital now. <em>SAT prep should be, too.</em></h1>
+    <p class="lead" data-i18n="lead">Apex SAT is a web platform for running an SAT prep course at your school. It was built by Juan Marco Bustamante from his own SAT Math and Reading &amp; Writing courses.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#video">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg>
+        <span data-i18n="watch">Watch the presentation · 3:37</span>
+      </a>
+      <a class="btn btn-ghost" data-wa href="https://wa.me/50369376695" target="_blank" rel="noopener">
+        <span data-i18n="talk">Talk to us on WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <figure class="screen" id="video" style="margin-left:0;margin-right:0">
+    <div class="chrome"><i></i><i></i><i></i><span><svg width="13" height="13" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M3.5 17.5 L14 6 L24.5 17.5" stroke="#2D5BD7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 22.5 L14 16 L19.5 22.5" stroke="#2D5BD7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/></svg>Apex SAT</span></div>
+    <video id="player" controls playsinline preload="metadata" poster="poster.jpg" src="apex-sat-schools.mp4" controlslist="nodownload" oncontextmenu="return false">
+      Your browser can't play this video.
+    </video>
+  </figure>
+  <p class="meta" data-i18n="meta">Presentation in English · 3:37 · Jump to a chapter:</p>
+  <ul class="chapters">
+    <li><button class="chap" type="button" data-t="13"><b>0:13</b><span data-i18n="c1">What Apex SAT is</span></button></li>
+    <li><button class="chap" type="button" data-t="28"><b>0:28</b><span data-i18n="c2">The diagnostic</span></button></li>
+    <li><button class="chap" type="button" data-t="45"><b>0:45</b><span data-i18n="c3">Practice</span></button></li>
+    <li><button class="chap" type="button" data-t="67"><b>1:07</b><span data-i18n="c4">Smart Practice</span></button></li>
+    <li><button class="chap" type="button" data-t="96"><b>1:36</b><span data-i18n="c5">Theory and vocabulary</span></button></li>
+    <li><button class="chap" type="button" data-t="112"><b>1:52</b><span data-i18n="c6">The teacher</span></button></li>
+    <li><button class="chap" type="button" data-t="137"><b>2:17</b><span data-i18n="c7">Families</span></button></li>
+    <li><button class="chap" type="button" data-t="162"><b>2:42</b><span data-i18n="c8">Privacy and security</span></button></li>
+    <li><button class="chap" type="button" data-t="180"><b>3:00</b><span data-i18n="c9">In the course</span></button></li>
+  </ul>
+
+  <section class="band" id="offer">
+    <h2 data-i18n="offerH">Two ways to bring Apex SAT to your school</h2>
+    <p class="sub" data-i18n="offerSub">Use the platform for your students, or have the complete course taught on your campus with the platform included.</p>
+    <div class="offer">
+      <article>
+        <span class="tag" data-i18n="o1tag">Option 1</span>
+        <h3 data-i18n="o1h">The platform</h3>
+        <p data-i18n="o1p">Every student gets their own account with the diagnostic, practice, Smart Practice, theory and vocabulary. The teacher's panel handles assignments and follow-up, and families get a report every Monday.</p>
+      </article>
+      <article>
+        <span class="tag" data-i18n="o2tag">Option 2</span>
+        <h3 data-i18n="o2h">The course, taught at your school</h3>
+        <p data-i18n="o2p">The complete SAT course, Math and Reading &amp; Writing, taught on your campus, with Apex SAT included for every student.</p>
+      </article>
+    </div>
+    <p class="note" data-i18n="offerNote">Dates, schedule and pricing are agreed with each school.</p>
+  </section>
+
+  <section class="band" id="students">
+    <h2 data-i18n="stH">What your students get</h2>
+    <p class="sub" data-i18n="stSub">Each student signs in with their own account and has everything in one place: practice, assignments, theory, vocabulary and their progress.</p>
+    <div class="grid4">
+      <article class="card"><span class="n">01</span><h3 data-i18n="f1h">A diagnostic to start</h3><p data-i18n="f1p">One for Math (22 questions) and one for Reading &amp; Writing (27). Each question is answered once and the answer is never shown: it simply measures, and sets each student's starting level in every skill.</p></article>
+      <article class="card"><span class="n">02</span><h3 data-i18n="f2h">About 3,000 questions</h3><p data-i18n="f2p">A bank organized by the structure of the official exam. Students build their own session by section, skill, difficulty and question type, with instant feedback and a step-by-step solution. Equations and figures look sharp, like in a textbook.</p></article>
+      <article class="card"><span class="n">03</span><h3 data-i18n="f3h">Smart Practice</h3><p data-i18n="f3p">An adaptive engine learns from each student's answers, gives priority to the skills that need more work and picks questions at the right level of challenge: about 70% correct. Every so often it goes back to what they've mastered, so they don't forget it.</p></article>
+      <article class="card"><span class="n">04</span><h3 data-i18n="f4h">Theory and vocabulary</h3><p data-i18n="f4p">The course theory lives inside the platform: presentations, workbooks, formula sheets and strategy guides. For Reading &amp; Writing, 262 high-frequency SAT words, with a glossary and flashcards.</p></article>
+    </div>
+  </section>
+
+  <section class="band" id="teachers">
+    <h2 data-i18n="tH">What the teacher and families get</h2>
+    <div class="grid2">
+      <article class="card"><span class="n">05</span><h3 data-i18n="f5h">The teacher's panel</h3><p data-i18n="f5p">Assign more than 250 ready-made sets by skill and difficulty, or custom assignments with a deadline. Students get up to three attempts per question, and the full solution if they miss the third. At any time, the teacher sees who completed each assignment, who didn't, and which questions each student missed.</p></article>
+      <article class="card"><span class="n">06</span><h3 data-i18n="f6h">A report every Monday</h3><p data-i18n="f6p">Generated automatically for each student, in two versions: a technical one the teacher uses to plan classes, and one for parents, in Spanish and in plain language. It shows how much they practiced, what percentage they got right, what went best and what to reinforce, and it downloads as a PDF, ready to send to each family. Parents don't need an account.</p></article>
+    </div>
+  </section>
+
+  <section class="band" id="privacy">
+    <h2 data-i18n="pH">Privacy by design</h2>
+    <ul class="checks">
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1F9D57"/><path d="M7.5 12.3l3 3 6-6.3" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="p1">The teacher creates the accounts: there's no open sign-up.</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1F9D57"/><path d="M7.5 12.3l3 3 6-6.3" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="p2">Each student sees only their own data, and that rule is verified by automated tests.</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1F9D57"/><path d="M7.5 12.3l3 3 6-6.3" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="p3">Correct answers don't reach the student's device until they've answered.</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1F9D57"/><path d="M7.5 12.3l3 3 6-6.3" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="p4">Practice isn't graded: it's a space to learn.</span></li>
+    </ul>
+  </section>
+
+  <section class="band" id="cycle">
+    <h2 data-i18n="cH">How it works in the course: a weekly cycle</h2>
+    <ol class="cycle">
+      <li><h3 data-i18n="s1h">Class</h3><p data-i18n="s1p">The teacher teaches the class.</p></li>
+      <li><h3 data-i18n="s2h">Assignment</h3><p data-i18n="s2p">The teacher posts the assignment in Apex.</p></li>
+      <li><h3 data-i18n="s3h">Smart Practice</h3><p data-i18n="s3p">Each student reinforces it with Smart Practice.</p></li>
+      <li><h3 data-i18n="s4h">Monday report</h3><p data-i18n="s4p">The report shows where to focus the next class.</p></li>
+    </ol>
+    <p class="note" data-i18n="cNote">Nothing to install for the school: it works in the browser, on a computer, tablet or phone.</p>
+  </section>
+
+  <section class="cta" id="contact">
+    <div>
+      <h2 data-i18n="ctaH">Bring Apex SAT to your school</h2>
+      <p data-i18n="ctaP">Write to me and I'll gladly answer your questions.</p>
+      <p class="who">Juan Marco Bustamante · Apex SAT</p>
+    </div>
+    <div class="side">
+      <span class="label">WhatsApp</span>
+      <span class="num">6937-6695</span>
+      <a class="btn btn-wa" data-wa href="https://wa.me/50369376695" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.5.3-1.6.5-3.2-.5a9.2 9.2 0 0 1-2.9-2.9c-1-1.6-.8-2.7-.4-3.1z" fill="#fff"/></svg>
+        <span data-i18n="ctaBtn">Message on WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span data-i18n="foot">Apex SAT · Digital SAT preparation for schools</span>
+    <span data-i18n="tm">SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, Apex SAT.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var T = {
+    en: {
+      title: "Apex SAT for schools",
+      wa: "Hi Juan Marco, I'd like information about Apex SAT for our school."
+    },
+    es: {
+      title: "Apex SAT para colegios",
+      wa: "Hola Juan Marco, me gustaría información sobre Apex SAT para nuestro colegio.",
+      barTag: "Para colegios",
+      kick: "Apex SAT para colegios",
+      h1: "El SAT ya es digital. <em>La preparación también debería serlo.</em>",
+      lead: "Apex SAT es una plataforma web para dar un curso de preparación para el SAT en su colegio. La creó Juan Marco Bustamante a partir de sus propios cursos de SAT Math y Reading &amp; Writing.",
+      watch: "Ver la presentación · 3:37",
+      talk: "Escríbanos por WhatsApp",
+      meta: "Presentación en inglés · 3:37 · Ir a un capítulo:",
+      c1: "Qué es Apex SAT", c2: "El diagnóstico", c3: "La práctica", c4: "Smart Practice", c5: "Teoría y vocabulario",
+      c6: "El profesor", c7: "Las familias", c8: "Privacidad y seguridad", c9: "En el curso",
+      offerH: "Dos formas de llevar Apex SAT a su colegio",
+      offerSub: "Use la plataforma con sus alumnos, o lleve el curso completo a su colegio con la plataforma incluida.",
+      o1tag: "Opción 1", o1h: "La plataforma",
+      o1p: "Cada alumno tiene su propia cuenta con el diagnóstico, la práctica, Smart Practice, la teoría y el vocabulario. El panel del profesor gestiona las tareas y el seguimiento, y las familias reciben un reporte cada lunes.",
+      o2tag: "Opción 2", o2h: "El curso, en su colegio",
+      o2p: "El curso completo de SAT, Matemática y Reading &amp; Writing, impartido en su colegio, con Apex SAT incluido para cada alumno.",
+      offerNote: "Fechas, horarios e inversión se acuerdan con cada colegio.",
+      stH: "Lo que reciben sus alumnos",
+      stSub: "Cada alumno entra con su propia cuenta y tiene todo en un solo lugar: práctica, tareas, teoría, vocabulario y su avance.",
+      f1h: "Un diagnóstico para empezar",
+      f1p: "Uno de Matemática (22 preguntas) y otro de Reading &amp; Writing (27). Cada pregunta se responde una sola vez y nunca se muestra la respuesta: solo mide, y fija el nivel de partida de cada alumno en cada habilidad.",
+      f2h: "Unas 3,000 preguntas",
+      f2p: "Un banco organizado con la estructura del examen oficial. El alumno arma su propia sesión por sección, habilidad, dificultad y tipo de pregunta, con corrección al instante y solución paso a paso. Las ecuaciones y figuras se ven nítidas, como en un libro.",
+      f3h: "Smart Practice",
+      f3p: "Un motor adaptativo aprende de las respuestas de cada alumno, da prioridad a las habilidades que necesitan más trabajo y elige preguntas con el reto justo: alrededor de 70% de acierto. Cada cierto tiempo vuelve a lo que ya domina, para que no se le olvide.",
+      f4h: "Teoría y vocabulario",
+      f4p: "La teoría del curso vive dentro de la plataforma: presentaciones, workbooks, hojas de fórmulas y guías de estrategia. Para Reading &amp; Writing, 262 palabras frecuentes del SAT, con glosario y flashcards.",
+      tH: "Lo que reciben el profesor y las familias",
+      f5h: "El panel del profesor",
+      f5p: "Asigna más de 250 sets listos por habilidad y dificultad, o tareas a la medida con fecha límite. El alumno tiene hasta tres intentos por pregunta y, si no la logra al tercero, ve la solución completa. En todo momento, el profesor ve quién completó cada tarea, quién no y en qué preguntas falló cada alumno.",
+      f6h: "Un reporte cada lunes",
+      f6p: "Se genera solo para cada alumno, en dos versiones: una técnica, con la que el profesor planifica las clases, y otra para los papás, en español y sin tecnicismos. Muestra cuánto practicó, qué porcentaje acertó, lo que mejor le salió y qué reforzar, y se descarga en PDF, listo para enviar a cada familia. Los papás no necesitan cuenta.",
+      pH: "Privacidad desde el diseño",
+      p1: "El profesor crea las cuentas: no hay registro abierto.",
+      p2: "Cada alumno ve solo sus propios datos, y esa regla se comprueba con pruebas automáticas.",
+      p3: "Las respuestas correctas no llegan al dispositivo del alumno hasta que responde.",
+      p4: "La práctica no lleva nota: es un espacio para aprender.",
+      cH: "Cómo funciona en el curso: un ciclo semanal",
+      s1h: "Clase", s1p: "El profesor da la clase.",
+      s2h: "Tarea", s2p: "El profesor publica la tarea en Apex.",
+      s3h: "Smart Practice", s3p: "Cada alumno la refuerza con Smart Practice.",
+      s4h: "Reporte del lunes", s4p: "El reporte muestra en qué enfocar la siguiente clase.",
+      cNote: "El colegio no tiene que instalar nada: funciona en el navegador, en computadora, tablet o celular.",
+      ctaH: "Lleve Apex SAT a su colegio",
+      ctaP: "Escríbame y con gusto respondo sus preguntas.",
+      ctaBtn: "Escribir por WhatsApp",
+      foot: "Apex SAT · Preparación para el Digital SAT para colegios",
+      tm: "SAT® es una marca registrada del College Board, que no está afiliado a Apex SAT ni lo respalda."
+    }
+  };
+  var nodes = document.querySelectorAll("[data-i18n]");
+  var EN = {};
+  nodes.forEach(function (n) { EN[n.getAttribute("data-i18n")] = n.innerHTML; });
+  Object.keys(EN).forEach(function (k) { if (!(k in T.en)) T.en[k] = EN[k]; });
+
+  function apply(lang) {
+    var d = T[lang] || T.en;
+    nodes.forEach(function (n) {
+      var k = n.getAttribute("data-i18n");
+      if (d[k] != null) n.innerHTML = d[k];
+    });
+    document.documentElement.lang = lang;
+    document.title = d.title;
+    document.querySelectorAll("[data-wa]").forEach(function (a) {
+      a.href = "https://wa.me/50369376695?text=" + encodeURIComponent(d.wa);
+    });
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+    });
+    try { localStorage.setItem("apx-lang", lang); } catch (e) {}
+  }
+
+  var start = "en";
+  try {
+    var saved = localStorage.getItem("apx-lang");
+    if (saved === "en" || saved === "es") start = saved;
+    else if ((navigator.language || "").toLowerCase().indexOf("es") === 0) start = "es";
+  } catch (e) {
+    if ((navigator.language || "").toLowerCase().indexOf("es") === 0) start = "es";
+  }
+  apply(start);
+
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { apply(b.getAttribute("data-lang")); });
+  });
+
+  var player = document.getElementById("player");
+  document.querySelectorAll(".chap").forEach(function (c) {
+    c.addEventListener("click", function () {
+      var t = Number(c.getAttribute("data-t")) || 0;
+      player.scrollIntoView({ behavior: "smooth", block: "center" });
+      try { player.currentTime = t; } catch (e) {}
+      var p = player.play();
+      if (p && p.catch) p.catch(function () {});
+    });
+  });
+})();
+</script>
+</body>
+</html>
